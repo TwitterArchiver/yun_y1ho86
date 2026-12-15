@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1804112443666497536",
+    "conversation_id": "2125941934388904317",
+    "created_at": "2026-11-27T01:26:04.000Z",
+    "display_text_range": [
+      25,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T02:26:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126125370818851310"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1841527273385840640",
+          "start": 0,
+          "username": "utu_qaq"
+        },
+        {
+          "end": 24,
+          "id": "1871856668818227200",
+          "start": 9,
+          "username": "SEISEI_YUYU_EX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126125370818851310",
+    "in_reply_to_user_id": "1841527273385840640",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125941934388904317",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@utu_qaq @SEISEI_YUYU_EX 晚安..."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1804112443666497536",
+        "conversation_id": "2125941934388904317",
+        "created_at": "2026-11-27T01:26:04.000Z",
+        "display_text_range": [
+          25,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T02:26:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126125370818851310"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1841527273385840640",
+              "start": 0,
+              "username": "utu_qaq"
+            },
+            {
+              "end": 24,
+              "id": "1871856668818227200",
+              "start": 9,
+              "username": "SEISEI_YUYU_EX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126125370818851310",
+        "in_reply_to_user_id": "1841527273385840640",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125941934388904317",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@utu_qaq @SEISEI_YUYU_EX 晚安..."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1841527273385840640",
+        "conversation_id": "2125941934388904317",
+        "created_at": "2026-11-26T13:17:09.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T14:17:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125941934388904317"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 25,
+              "id": "1871856668818227200",
+              "start": 10,
+              "username": "SEISEI_YUYU_EX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125941934388904317",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 12860,
+          "like_count": 69,
+          "quote_count": 7,
+          "reply_count": 30,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "讣告\n接其家人通知，@SEISEI_YUYU_EX/青u已于本月19日（或17日）晚，因烧炭离世。\n其生前饱受精神障碍折磨，愿其逝后往生极乐。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-21T11:24:52.000Z",
+        "description": "06｜infj｜物理学在读，对哲学历史音乐颇有兴趣｜愿徘徊的灵魂寻到各自的出路",
+        "id": "1804112443666497536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126125370818851310",
+        "name": "蕓蘙",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1804112443666497536/1777460983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048129369995112448/CkKVlB2q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94,
+          "following_count": 167,
+          "like_count": 95,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 309
+        },
+        "url": "",
+        "username": "yun_y1ho86",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-02T17:15:06.000Z",
+        "description": "中国语 日本語",
+        "id": "1841527273385840640",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125942173925605746",
+        "name": "utu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1841527273385840640/1762623939",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105533788742946816/2r5J8Cx-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 68,
+          "following_count": 68,
+          "like_count": 367,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 388
+        },
+        "url": "",
+        "username": "utu_qaq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-25T09:53:30.000Z",
+        "description": "不幸は止まない",
+        "id": "1871856668818227200",
+        "is_identity_verified": false,
+        "location": "ELYSIUM",
+        "most_recent_tweet_id": "2122649731788837118",
+        "name": "青々悠々",
+        "pinned_tweet_id": "2071602421760147494",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1871856668818227200/1742742017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048474911338037248/XNMIyi5u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 274,
+          "following_count": 571,
+          "like_count": 8866,
+          "listed_count": 2,
+          "media_count": 107,
+          "tweet_count": 1322
+        },
+        "url": "",
+        "username": "SEISEI_YUYU_EX",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

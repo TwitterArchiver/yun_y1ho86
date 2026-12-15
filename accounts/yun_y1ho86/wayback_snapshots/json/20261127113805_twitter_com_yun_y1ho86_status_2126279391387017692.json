@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1804112443666497536",
+    "conversation_id": "2126213277202145326",
+    "created_at": "2026-11-27T11:38:05.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T12:38:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126279391387017692"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1732817691499765761",
+          "start": 0,
+          "username": "flos_anemone"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126279391387017692",
+    "in_reply_to_user_id": "1732817691499765761",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126213277202145326",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@flos_anemone 戒！（已戒）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1804112443666497536",
+        "conversation_id": "2126213277202145326",
+        "created_at": "2026-11-27T11:38:05.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:38:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126279391387017692"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1732817691499765761",
+              "start": 0,
+              "username": "flos_anemone"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126279391387017692",
+        "in_reply_to_user_id": "1732817691499765761",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126213277202145326",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@flos_anemone 戒！（已戒）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732817691499765761",
+        "conversation_id": "2126213277202145326",
+        "created_at": "2026-11-27T07:15:23.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:15:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126213277202145326"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126213277202145326",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2885,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 20,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想听听药圈外的人对药物滥用的看法"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-06-21T11:24:52.000Z",
+        "description": "06｜infj｜物理学在读，对哲学历史音乐颇有兴趣｜愿徘徊的灵魂寻到各自的出路",
+        "id": "1804112443666497536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126279391387017692",
+        "name": "蕓蘙",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1804112443666497536/1777460983",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048129369995112448/CkKVlB2q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94,
+          "following_count": 167,
+          "like_count": 95,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 311
+        },
+        "url": "",
+        "username": "yun_y1ho86",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T17:41:53.000Z",
+        "description": "Buy me a (endless) dream.\nMtX | 中抑中焦 | 精神稳定 | 💊 | 少量🔪\n正在努力戒，遵处方治疗中～！\n最喜欢的妈妈@flower80275\n友一切！欢迎来找我玩喵",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 75,
+                "username": "flower80275"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/anemone26745",
+                "end": 23,
+                "expanded_url": "http://ngl.link/anemone26745",
+                "start": 0,
+                "url": "https://t.co/anRN6XA3I2"
+              }
+            ]
+          }
+        },
+        "id": "1732817691499765761",
+        "is_identity_verified": false,
+        "location": "夢",
+        "most_recent_tweet_id": "2126277475135303974",
+        "name": "Anemone💐",
+        "pinned_tweet_id": "2122583425316196814",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732817691499765761/1777228422",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048470587430096896/4rhT8x0d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 120,
+          "following_count": 285,
+          "like_count": 1702,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 487
+        },
+        "url": "https://t.co/anRN6XA3I2",
+        "username": "flos_anemone",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
